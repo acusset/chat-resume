@@ -1,0 +1,12 @@
+{
+  "files.autoSave": "onFocusChange",
+  "editor.codeActionsOnSave": {
+    "source.organizeImports.biome": "always",
+    "source.fixAll.biome": "always"
+  },
+  "github.copilot.chat.commitMessageGeneration.instructions": [
+    {
+        "file": ".github/commit.instructions.md"
+    }
+  ]
+}
